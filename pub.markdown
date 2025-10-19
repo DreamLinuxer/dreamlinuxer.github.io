@@ -1,6 +1,8 @@
 ---
 title: Publication
 ---
+1. Tianyu Chen, Darshal Shetty, Jeremy G. Siek, Chao-Hong Chen, Weixi Ma, Arnaud Venet, and Rocky Liu. 2025. Gradual Metaprogramming. In Proceedings of the 10th ACM SIGPLAN International Workshop on Type-Driven Development (TyDe '25). DOI: <https://doi.org/10.1145/3759538.375965>
+
 1. Chao-Hong Chen and Amr Sabry. A Computational Interpretation of Compact Closed Categories: Reversible Programming with Negative and Fractional Types. 2021 Symposium on Principles of Programming Languages (POPL). [[artifact](https://github.com/DreamLinuxer/popl21-artifact)][[errata](https://github.com/DreamLinuxer/popl21-artifact/raw/main/Doc/errata.pdf)]
 
 1. Fang-Yi Lo, Chao-Hong Chen and Ying-ping Chen. Shrinking Counterexamples in Property-Based Testing with Genetic Algorithms. 2020 IEEE Congress on Evolutionary Computation (CEC). DOI: <https://doi.org/10.1109/CEC48606.2020.9185807>
