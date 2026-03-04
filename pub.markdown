@@ -1,6 +1,8 @@
 ---
 title: Publication
 ---
+1. Jen-Chieh Hsu, Chao-Hong Chen and Raylin Tso. A generic construction of efficient oblivious signature protocols. IEEE Transactions on Reliability, 2026. DOI: <https://doi.org/10.1109/TR.2026.3665705>
+
 1. Tianyu Chen, Darshal Shetty, Jeremy G. Siek, Chao-Hong Chen, Weixi Ma, Arnaud Venet, and Rocky Liu. 2025. Gradual Metaprogramming. In Proceedings of the 10th ACM SIGPLAN International Workshop on Type-Driven Development (TyDe '25). DOI: <https://doi.org/10.1145/3759538.3759650>
 
 1. Chao-Hong Chen and Amr Sabry. A Computational Interpretation of Compact Closed Categories: Reversible Programming with Negative and Fractional Types. 2021 Symposium on Principles of Programming Languages (POPL). [[artifact](https://github.com/DreamLinuxer/popl21-artifact)][[errata](https://github.com/DreamLinuxer/popl21-artifact/raw/main/Doc/errata.pdf)]
